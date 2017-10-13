@@ -56,4 +56,4 @@ PRODUCT_PACKAGES += \
 ...
 ```
 
-8. Continue the build as per usual, starting from [here](https://copperhead.co/android/docs/building#setting-up-the-build-environment). When the build is completed, install CopperheadOS. This application will now be included in the operating system!
+8. Continue the build as per usual, starting from [here](https://copperhead.co/android/docs/building#setting-up-the-build-environment). When the build is completed, [install CopperheadOS](https://copperhead.co/android/docs/install). This application will now be included in the operating system!
