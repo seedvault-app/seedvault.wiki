@@ -56,4 +56,4 @@ PRODUCT_PACKAGES += \
 ...
 ```
 
-8. Continue the build as per usual, starting from [here](https://copperhead.co/android/docs/building#setting-up-the-build-environment).
+8. Continue the build as per usual, starting from [setting up the build environment](https://copperhead.co/android/docs/building#setting-up-the-build-environment).
