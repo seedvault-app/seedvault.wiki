@@ -32,11 +32,11 @@ vim default.xml
 ```
 git add default.xml
 git commit -m "Switch backup application to external remote"
+cd ..
 ```
 
 6. Create the CopperheadOS directory and synchronize the source tree using the local manifest:
 ```
-cd ..
 mkdir copperheados
 mv platform_manifest copperheados
 cd copperheados
