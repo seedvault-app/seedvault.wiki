@@ -44,7 +44,7 @@ repo init -u platform_manifest -b oreo-r3-release
 repo sync -j32
 ```
 
-7. Add the backup application entry to `PRODUCT_PACKAGES`:
+7. Once the source tree is finished synchronizing, add the `Backup` entry to `PRODUCT_PACKAGES`:
 ```
 vim build/target/product/core.mk
 ```
