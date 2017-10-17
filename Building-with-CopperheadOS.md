@@ -6,14 +6,14 @@ Building CopperheadOS with this application will be similar to a standard build,
 
 1. Clone the official CopperheadOS manifest:
 ```
-git clone https://github.com/CopperheadOS/platform_manifest.git
+$ git clone https://github.com/CopperheadOS/platform_manifest.git
 ```
 
 2. Check out the tag or branch that you are interested in using:
 ```
-cd platform_manifest
-git checkout oreo-r3-release
-vim default.xml
+$ cd platform_manifest
+$ git checkout oreo-r3-release
+$ vim default.xml
 ```
 
 3. Add a remote entry for my Github account, or fork this application and use your own:
@@ -30,23 +30,23 @@ vim default.xml
 
 5. Commit the changes:
 ```
-git add default.xml
-git commit -m "Switch backup application to external remote"
-cd ..
+$ git add default.xml
+$ git commit -m "Switch backup application to external remote"
+$ cd ..
 ```
 
 6. Create the CopperheadOS directory and synchronize the source tree using the local manifest:
 ```
-mkdir copperheados
-mv platform_manifest copperheados
-cd copperheados
-repo init -u platform_manifest -b oreo-r3-release
-repo sync -j32
+$ mkdir copperheados
+$ mv platform_manifest copperheados
+$ cd copperheados
+$ repo init -u platform_manifest -b oreo-r3-release
+$ repo sync -j32
 ```
 
 7. Once the source tree is finished synchronizing, add the `Backup` entry to `PRODUCT_PACKAGES`:
 ```
-vim build/target/product/core.mk
+$ vim build/target/product/core.mk
 ```
 ```
 ...
