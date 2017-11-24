@@ -2,7 +2,7 @@
 - [CopperheadOS build dependencies](https://copperhead.co/android/docs/building#build-dependencies)
 
 ### Building
-Building CopperheadOS with this application will be similar to a standard build, the main difference being that you will use a local manifest to synchronize the source tree, rather than [the official one](https://github.com/CopperheadOS/platform_manifest).
+Building CopperheadOS with this application will be similar to a standard build, except you will use a local manifest to synchronize the source tree, rather than [the official one](https://github.com/CopperheadOS/platform_manifest).
 
 1. Clone the official CopperheadOS manifest:
 ```
