@@ -7,7 +7,7 @@ If you are interested in using this application on your existing AOSP installati
 
 ### Installing
 
-1. Download the release binaries:
+1. Download the latest release binaries:
 ```
 wget https://github.com/stevesoltys/backup/releases/download/0.1.0/app-release-unsigned.apk
 wget https://github.com/stevesoltys/backup/releases/download/0.1.0/permissions_com.stevesoltys.backup.xml
