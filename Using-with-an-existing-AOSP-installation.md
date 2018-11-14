@@ -7,8 +7,6 @@ If you are interested in using this application on your existing AOSP installati
 
 ### Installing
 
-To do this, you'll need to install `app-release-unsigned.apk` from the [latest release](https://github.com/stevesoltys/backup/releases) and install it in `/system/priv-app`. After installing, you'll need to whitelist the application permissions / services.
-
 1. Download the release binaries:
 ```
 # wget https://github.com/stevesoltys/backup/releases/download/0.1.0/app-release-unsigned.apk
