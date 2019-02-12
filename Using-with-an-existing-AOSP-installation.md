@@ -9,9 +9,9 @@ If you are interested in using this application on your existing AOSP installati
 
 1. Download the latest release binaries:
 ```
-wget https://github.com/stevesoltys/backup/releases/download/0.1.0/app-release-unsigned.apk
-wget https://github.com/stevesoltys/backup/releases/download/0.1.0/permissions_com.stevesoltys.backup.xml
-wget https://github.com/stevesoltys/backup/releases/download/0.1.0/whitelist_com.stevesoltys.backup.xml
+wget https://github.com/stevesoltys/backup/releases/download/0.1.2/app-release-unsigned.apk
+wget https://github.com/stevesoltys/backup/releases/download/0.1.2/permissions_com.stevesoltys.backup.xml
+wget https://github.com/stevesoltys/backup/releases/download/0.1.2/whitelist_com.stevesoltys.backup.xml
 ```
 
 2. Copy the release binaries to your Android device:
