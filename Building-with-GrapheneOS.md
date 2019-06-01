@@ -1,12 +1,12 @@
 ### Requirements
-- [CopperheadOS build dependencies](https://copperhead.co/android/docs/building#build-dependencies)
+- [GrapheneOS build dependencies](https://grapheneos.org/build#build-dependencies)
 
 ### Building
-Building CopperheadOS with this application will be similar to a standard build, except you will use a local manifest to synchronize the source tree, rather than [the official one](https://github.com/CopperheadOS/platform_manifest).
+Building GrapheneOS with this application will be similar to a standard build, except you will use a local manifest to synchronize the source tree, rather than [the official one](https://github.com/GrapheneOS/platform_manifest).
 
-1. Clone the official CopperheadOS manifest:
+1. Clone the official GrapheneOS manifest:
 ```
-# git clone https://github.com/CopperheadOS/platform_manifest.git
+# git clone https://github.com/GrapheneOS/platform_manifest.git
 ```
 
 2. Check out the tag or branch that you are interested in using:
@@ -35,11 +35,11 @@ Building CopperheadOS with this application will be similar to a standard build,
 # cd ..
 ```
 
-6. Create the CopperheadOS directory and synchronize the source tree using the local manifest:
+6. Create the GrapheneOS directory and synchronize the source tree using the local manifest:
 ```
-# mkdir copperheados
-# mv platform_manifest copperheados
-# cd copperheados
+# mkdir grapheneos
+# mv platform_manifest grapheneos
+# cd grapheneos
 # repo init -u platform_manifest -b oreo-r3-release
 # repo sync -j32
 ```
@@ -56,4 +56,4 @@ PRODUCT_PACKAGES += \
 ...
 ```
 
-8. Continue the build as per usual, starting from [setting up the build environment](https://copperhead.co/android/docs/building#setting-up-the-build-environment).
+8. Continue the build as per usual, starting from [browser and webview](https://grapheneos.org/build#browser-and-webview).
