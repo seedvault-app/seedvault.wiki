@@ -25,7 +25,7 @@ Building AOSP with this application will be similar to a standard build, except 
 
 4. Find the current backup application entry and switch to the new remote:
 ```
-<project path="packages/apps/Backup" name="backup" remote="stevesoltys-github" />
+<project path="packages/apps/Backup" name="backup-prebuilt" remote="stevesoltys-github" />
 ```
 
 5. Commit the changes:
