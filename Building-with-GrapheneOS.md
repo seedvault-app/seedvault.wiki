@@ -25,7 +25,7 @@ Building GrapheneOS with this application will be similar to a standard build, e
 
 4. Find the current backup application entry and switch to the new remote:
 ```
-<project path="packages/apps/Backup" name="backup-prebuilt" remote="stevesoltys-github" />
+<project path="packages/apps/Seedvault" name="seedvault-prebuilt" remote="stevesoltys-github" />
 ```
 
 5. Commit the changes:
@@ -51,7 +51,7 @@ Building GrapheneOS with this application will be similar to a standard build, e
 ```
 ...
 PRODUCT_PACKAGES += \
-    Backup \
+    Seedvault \
     BasicDreams \
 ...
 ```
