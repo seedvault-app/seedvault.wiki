@@ -44,7 +44,7 @@ Building GrapheneOS with this application will be similar to a standard build, e
 # repo sync -j32
 ```
 
-7. Once the source tree is finished synchronizing, add the `Backup` entry to `PRODUCT_PACKAGES`:
+7. Once the source tree is finished synchronizing, add the `Seedvault` entry to `PRODUCT_PACKAGES`:
 ```
 # vim build/target/product/core.mk
 ```
