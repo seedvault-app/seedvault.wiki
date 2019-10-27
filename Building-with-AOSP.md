@@ -25,7 +25,7 @@ Building AOSP with this application will be similar to a standard build, except 
 
 4. Find the current backup application entry and switch to the new remote:
 ```
-<project path="packages/apps/Backup" name="backup-prebuilt" remote="stevesoltys-github" />
+<project path="packages/apps/Seedvault" name="seedvault-prebuilt" remote="stevesoltys-github" />
 ```
 
 5. Commit the changes:
@@ -44,14 +44,14 @@ Building AOSP with this application will be similar to a standard build, except 
 # repo sync -j32
 ```
 
-7. Once the source tree is finished synchronizing, add the `Backup` entry to `PRODUCT_PACKAGES`:
+7. Once the source tree is finished synchronizing, add the `Seedvault` entry to `PRODUCT_PACKAGES`:
 ```
 # vim build/target/product/core.mk
 ```
 ```
 ...
 PRODUCT_PACKAGES += \
-    Backup \
+    Seedvault \
     BasicDreams \
 ...
 ```
