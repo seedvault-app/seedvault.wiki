@@ -12,7 +12,7 @@ Building AOSP with this application will be similar to a standard build, except 
 2. Check out the tag or branch that you are interested in using:
 ```
 # cd platform_manifest
-# git checkout oreo-r3-release
+# git checkout master
 # vim default.xml
 ```
 
@@ -40,7 +40,7 @@ Building AOSP with this application will be similar to a standard build, except 
 # mkdir aosp
 # mv platform_manifest aosp
 # cd aosp
-# repo init -u platform_manifest -b oreo-r3-release
+# repo init -u platform_manifest -b master
 # repo sync -j32
 ```
 
