@@ -23,7 +23,7 @@ Building AOSP with this application will be similar to a standard build, except 
     revision="refs/heads/master" />
 ```
 
-4. Find the current backup application entry and switch to the new remote:
+4. Add a new project entry for the backup application:
 ```
 <project path="packages/apps/Seedvault" name="seedvault-prebuilt" remote="stevesoltys-github" />
 ```
