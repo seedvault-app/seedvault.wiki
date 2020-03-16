@@ -1,3 +1,5 @@
+## This is likely outdated - GrapheneOS may soon include this application in its source tree.
+
 ### Requirements
 - [GrapheneOS build dependencies](https://grapheneos.org/build#build-dependencies)
 
