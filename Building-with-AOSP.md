@@ -65,6 +65,6 @@ PRODUCT_PACKAGES += \
 
 9. If you are building for a device that has an existing install of AOSP on it, you will need to bump the settings version, as done here: https://gitlab.com/calyxos/platform_frameworks_base/commit/9738a0c752dd75b1c6146882e2ca53a2232e7148
 
-Make sure the settings `currentVersion` variable is incremented correctly for your personal source tree - don't blindly copy the above.
+    Make sure the settings `currentVersion` variable is incremented correctly for your personal source tree - don't blindly copy the above.
 
 9. Continue the build as per usual, starting from [Preparing to Build](https://source.android.com/setup/build/building).
