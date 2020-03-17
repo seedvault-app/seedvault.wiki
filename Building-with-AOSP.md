@@ -16,7 +16,7 @@ Building AOSP with this application will be similar to a standard build, except 
 # vim default.xml
 ```
 
-3. Add a remote entry for my Github account, or fork this application and use your own:
+3. Add a remote entry for my Github account, or fork [the prebuilt repository](https://github.com/stevesoltys/seedvault-prebuilt) and use your own:
 ```
 <remote name="stevesoltys-github"
     fetch="https://github.com/stevesoltys/"
