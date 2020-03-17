@@ -18,7 +18,7 @@ Building AOSP with this application will be similar to a standard build, except 
 
 3. Add a remote entry for my Github account, or fork this application and use your own:
 ```
-<remote  name="stevesoltys-github"
+<remote name="stevesoltys-github"
     fetch="https://github.com/stevesoltys/"
     revision="refs/heads/master" />
 ```
@@ -31,7 +31,7 @@ Building AOSP with this application will be similar to a standard build, except 
 5. Commit the changes:
 ```
 # git add default.xml
-# git commit -m "Switch backup application to external remote"
+# git commit -m "Add backup application"
 # cd ..
 ```
 
