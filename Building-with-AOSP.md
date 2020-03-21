@@ -68,3 +68,11 @@ PRODUCT_PACKAGES += \
     Make sure the settings `currentVersion` variable is incremented correctly for your personal source tree - don't blindly copy the above.
 
 9. Continue the build as per usual, starting from [Preparing to Build](https://source.android.com/setup/build/building).
+
+#  Notes
+If you'd like, you can ignore steps 8 and 9, but after installation you will need to manually set the transport through ADB on each device that you install the AOSP build on:
+
+```
+# adb shell bmgr enable true
+# adb shell bmgr transport com.stevesoltys.seedvault.transport.ConfigurableBackupTransport
+```
