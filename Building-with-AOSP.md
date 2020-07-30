@@ -1,4 +1,5 @@
 ### Requirements
+- Only Android 10 is currently supported
 - [AOSP build dependencies](https://source.android.com/setup/build/requirements)
 
 ### Building
