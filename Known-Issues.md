@@ -4,7 +4,7 @@ Android gives apps the option to [opt-out of](https://developer.android.com/guid
 
 It is not yet widely known that backups can now be **encrypted** with a device key and even [Google claims that it can not access backup data](https://security.googleblog.com/2018/10/google-and-android-have-your-back-by.html) [[audit](https://www.nccgroup.com/us/our-research/android-cloud-backuprestore/?research=Public+Reports)]. Instead of opting out completely, app developers can say that their app [should only get backed up, if the backup is encrypted](https://developer.android.com/guide/topics/data/autobackup#define-device-conditions).
 
-So if you are annoyed that your favorite app is not included in backups, you can contact the app's developers and make them aware of this option.
+So if you are annoyed that your favorite app is not included in backups, you can contact the app's developers and make them aware of this option. For example, [this is](https://github.com/grote/Transportr/commit/4dc38f429f75909a088d8bd8a5b3b5ddd8030f71) how the Transportr app enabled only encrypted backups.
 
 However, keep in mind that some security critical apps such as [Signal](https://signal.org/) or [Briar](https://briarproject.org/) might still have good reasons to opt-out of backup completely.
 
