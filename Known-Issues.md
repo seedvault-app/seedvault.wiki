@@ -1,8 +1,20 @@
+# Some apps don't allow to be backed up
+
+Android gives apps the option to [opt-out of](https://developer.android.com/guide/topics/data/autobackup#EnablingAutoBackup) [the system backup](https://developer.android.com/guide/topics/manifest/application-element#allowbackup). Many privacy respecting apps used this option to prevent user data ending up on Google servers. Unfortunately, this also affects encrypted backups done via Seedvault as the opt-out is enforced by the system.
+
+It is not yet widely known that backups can now be **encrypted** with a device key and even [Google claims that it can not access backup data](https://security.googleblog.com/2018/10/google-and-android-have-your-back-by.html) [[audit](https://www.nccgroup.com/us/our-research/android-cloud-backuprestore/?research=Public+Reports)]. Instead of opting out completely, app developers can say that their app [should only get backed up, if the backup is encrypted](https://developer.android.com/guide/topics/data/autobackup#define-device-conditions).
+
+So if you are annoyed that your favorite app is not included in backups, you can contact the app's developers and make them aware of this option.
+
+However, keep in mind that some security critical apps such as [Signal](https://signal.org/) or [Briar](https://briarproject.org/) might still have good reasons to opt-out of backup completely.
+
 # Apps that are stopped do not get backed up
 
 An app that carries [`FLAG_STOPPED`](https://developer.android.com/reference/android/content/pm/ApplicationInfo#FLAG_STOPPED) will be [excluded from backups by the system](http://aosp.opersys.com/xref/android-10.0.0_r41/xref/frameworks/base/services/backup/java/com/android/server/backup/utils/AppBackupUtils.java#111).
 
 This can happen if an app
-* has been force-stopped
-* has been cleared.
-* has just been installed.
+* has been force-stopped (e.g. by the user in settings or a task killer)
+* has been cleared
+* has just been installed (and was not yet used)
+
+A user can notice this by looking at the timestamp of the apps in the "App backup status" page. However, if an app gets used, it will not be stopped and thus get backed up.
