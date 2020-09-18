@@ -1,4 +1,4 @@
-# Some apps don't allow to be backed up
+# Why do some apps not allow to get backed up?
 
 Android gives apps the option to [opt-out of](https://developer.android.com/guide/topics/data/autobackup#EnablingAutoBackup) [the system backup](https://developer.android.com/guide/topics/manifest/application-element#allowbackup). Many privacy respecting apps used this option to prevent user data ending up on Google servers. Unfortunately, this also affects encrypted backups done via Seedvault as the opt-out is enforced by the system.
 
@@ -8,7 +8,7 @@ So if you are annoyed that your favorite app is not included in backups, you can
 
 However, keep in mind that some security critical apps such as [Signal](https://signal.org/) or [Briar](https://briarproject.org/) might still have good reasons to opt-out of backup completely.
 
-# Apps that are stopped do not get backed up
+# Why do apps not get backed up when not recently used?
 
 An app that carries [`FLAG_STOPPED`](https://developer.android.com/reference/android/content/pm/ApplicationInfo#FLAG_STOPPED) will be [excluded from backups by the system](http://aosp.opersys.com/xref/android-11.0.0_r3/xref/frameworks/base/services/backup/java/com/android/server/backup/utils/AppBackupUtils.java#111).
 
