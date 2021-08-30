@@ -18,3 +18,8 @@ This can happen if an app
 * has just been installed (and was not yet used)
 
 A user can notice this by looking at the timestamp of the apps in the "App backup status" page. However, if an app gets used, it will not be stopped and thus get backed up.
+
+
+# Where is my backup stored?
+
+It is saved in the `.SeedVaultAndroidBackup` directory in your chosen backup location. On non-Windows systems this is a hidden folder due to the `.` prefix. As syncing hidden files is disabled in the Nextcloud desktop clients by default, the backup data does not end up on your connected desktop clients. If you have the synchronization of hidden files enabled and use Nextcloud, it is recommend to put `.SeedVaultAndroidBackup` on your exclude list.
