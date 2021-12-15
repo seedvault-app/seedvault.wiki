@@ -23,3 +23,13 @@ A user can notice this by looking at the timestamp of the apps in the "App backu
 # Where is my backup stored?
 
 It is saved in the `.SeedVaultAndroidBackup` directory in your chosen backup location. On non-Windows systems this is a hidden folder due to the `.` prefix. As syncing hidden files is disabled in the Nextcloud desktop clients by default, the backup data does not end up on your connected desktop clients. If you have the synchronization of hidden files enabled and use Nextcloud, it is recommend to put `.SeedVaultAndroidBackup` on your exclude list.
+
+# How to restore after passing through setup wizard?
+
+Note that this is a **experimental feature**. Restoring an entire backup on an existing system has not been tested thoroughly, and may or may not cause issues on the device you are running on. Whether it works may also depend on how “fresh” the Android installation still is.
+
+If you have the “auto restore” enabled, app data for newly installed apps does get automatically restored. This may be an alternative here.
+
+If you still want to proceed and trigger a full system restore after installation, you can go to your dialer app and type `*#*#7378673#*#*` or use the [vanity number](https://en.wikipedia.org/wiki/Phoneword) `*#*#RESTORE#*#*` by typing the letters in your dialer.
+
+Do note that this will only work if you have not already set up a new recovery code in Seedvault. If you already have, you can clear all app data and then use the dialer code.
