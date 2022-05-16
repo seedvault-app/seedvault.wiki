@@ -58,7 +58,7 @@ PRODUCT_PACKAGES += \
 ...
 ```
 
-8. Add or replace the transport in `overlay/common/frameworks/base/packages/SettingsProvider/res/values/default.xml`:
+8. Add or replace the transport in `frameworks/base/packages/SettingsProvider/res/values/default.xml`:
 
 ```xml
 <bool name="def_backup_enabled">true</bool>
