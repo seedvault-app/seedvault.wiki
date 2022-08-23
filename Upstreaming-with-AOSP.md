@@ -14,9 +14,11 @@ Other than public APIs, Seedvault also uses specific private or system-only APIs
 
 At the time of writing this documentation, the [app](https://github.com/seedvault-app/seedvault/tree/android13/app) and [contactsbackup](https://github.com/seedvault-app/seedvault/tree/android13/contactsbackup) module hosts these `.jar` file which should be updated with the new Android release.
 
-- libs: [app/libs/android.jar](https://github.com/seedvault-app/seedvault/blob/android13/app/libs/android.jar) | AOSP: `out/target/common/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/classes.jar`
-- libs: [app/libs/libcore.jar](https://github.com/seedvault-app/seedvault/blob/android13/app/libs/libcore.jar) | AOSP: `out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/classes.jar`
-- libs: [contactsbackup/libs/com.android.vcard.jar](https://github.com/seedvault-app/seecontactsbackup/libs/dvault/blob/android13/contactsbackup/libs/com.android.vcard.jar) | AOSP: `out/target/common/obj/JAVA_LIBRARIES/com.android.vcard_intermediates/classes.jar`
+|libs|AOSP|
+|---|---|
+|[app/libs/android.jar](https://github.com/seedvault-app/seedvault/blob/android13/app/libs/android.jar)|`out/target/common/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/classes.jar`|
+|[app/libs/libcore.jar](https://github.com/seedvault-app/seedvault/blob/android13/app/libs/libcore.jar)|`out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/classes.jar`|
+|[contactsbackup/libs/com.android.vcard.jar](https://github.com/seedvault-app/seecontactsbackup/libs/dvault/blob/android13/contactsbackup/libs/com.android.vcard.jar)|`out/target/common/obj/JAVA_LIBRARIES/com.android.vcard_intermediates/classes.jar`|
 
 > The path mentioned in AOSP is for `user` builds and may be different in the case of other build types.
 
