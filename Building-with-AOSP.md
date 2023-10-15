@@ -1,6 +1,4 @@
 ### Requirements
-- Only Android 11 is currently supported in the development branches
-- For Android 10 or 9, use the `android10` or `android9` branches.
 - [AOSP build dependencies](https://source.android.com/setup/build/requirements)
 
 ### Building
