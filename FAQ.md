@@ -26,7 +26,9 @@ It is saved in the `.SeedVaultAndroidBackup` directory in your chosen backup loc
 
 # How to restore after passing through setup wizard?
 
-Note that this is a **experimental feature**. Restoring an entire backup on an existing system has not been tested thoroughly, and may or may not cause issues on the device you are running on. Whether it works may also depend on how “fresh” the Android installation still is.
+> Starting with Android 15, Seedvault supports restore at any time from the 3-dot menu on the main screen.
+
+Before Android 14, restoring an entire backup on an existing system has not been tested thoroughly, and may or may not cause issues on the device you are running on. Whether it works may also depend on how “fresh” the Android installation still is.
 
 If you have the “auto restore” enabled, app data for newly installed apps does get automatically restored. This may be an alternative here.
 
