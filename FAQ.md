@@ -1,3 +1,10 @@
+# I have an issue with Seedvault, how do I fix it?
+
+Please see the [known issues](../Known-Issues), if yours is already listed.
+If not, you can [ask a question](https://github.com/seedvault-app/seedvault/discussions)
+or if you are sure that you hit a problem with Seedvault itself,
+[file a ticket](https://github.com/seedvault-app/seedvault/issues/new).
+
 # Why do some apps not allow to get backed up?
 
 Android gives apps the option to [opt-out of](https://developer.android.com/guide/topics/data/autobackup#EnablingAutoBackup) [the system backup](https://developer.android.com/guide/topics/manifest/application-element#allowbackup). Many privacy respecting apps used this option to prevent user data ending up on Google servers. Unfortunately, this also affects encrypted backups done via Seedvault as the opt-out is enforced by the system.
