@@ -1,6 +1,6 @@
 # I have an issue with Seedvault, how do I fix it?
 
-Please see the [known issues](../Known-Issues), if yours is already listed.
+Please see the [known issues](../wiki/Known-Issues), if yours is already listed.
 If not, you can [ask a question](https://github.com/seedvault-app/seedvault/discussions)
 or if you are sure that you hit a problem with Seedvault itself,
 [file a ticket](https://github.com/seedvault-app/seedvault/issues/new).
